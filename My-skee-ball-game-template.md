@@ -1,313 +1,68 @@
+Progression & Customization
+The game is heavily built around character progression via items and the unique Charm system.
 
-🎮 Game Design Document – Hit Hundo
+Items and Stats
+Items come in three types:
 
-Overview
-Game Name(s): Hit Hundo
+Active Items: Used with the A, S, or D keys during gameplay.
 
+Passive Items: Permanent stat boosts or new ball effects (e.g., Double Ball, Exploding Balls).
 
-Premise:
- A skee-ball x pinball roguelike that grows more chaotic as you play. Power-ups let you break the limits of skee-ball—smashing glass, destroying the machine, and battling otherworldly creatures through the skee-ball lanes. Balls entering score holes act as attacks, like a live game of Plants vs. Zombies.
+Mechanical Adjustment Items: Items that physically change the Skee-Ball machine/lane (e.g., bigger score holes, temporary booster pads).
 
+Major Stats:
 
-Session Length: Designed to be completed in one sitting.
+Ball Size: Affects speed and point potential.
 
+Speed: Determines whether a hit is strong enough to crack the machine.
 
-Platforms: PC → Mobile → Other (future).
+Throw Speed: The speed at which you can launch the ball.
 
+Points: The base damage/score of your throw.
 
+Charms (The Big Deal)
+Charms are unique character-altering items, divided into two types:
 
-Art Style & Feel
-Nice particle effects.
+Big Over All Charm (Amulet): You start with one, and it defines the general theme of your character. It is primarily built up and enhanced by your collection of small charms.
 
+Small Charms (Runes): Provide specific, often chance-based, abilities (e.g., "ball might split in two if velocity goes over 61").
 
-Background edges styled like Mother 3 battle backgrounds.
+Capacity: You can hold a maximum of 5 Charms. Small Charms take 1 space, Big Charms take 2.
 
+Building Charms: Both big and small charms can be leveled up by completing in-game actions like hitting a 100-score hole three times in a row, adding a small percentage toward their contribution to the Big Charm.
 
-Skee-ball/enemy interactions have Beat Saber-like particle hits.
+Multipliers (Chance Up & Money Up)
+The game features a Chance Up (item/event probability) and Money Up (ticket gain) system that increases as your "chance percentage" is high.
 
+Chance Percentage is boosted by successful play actions:
 
-Micro-animations to make the game feel alive.
+Not getting hit.
 
+Going over a score threshold.
 
-Satisfying sound/game juice:
+Breaking the machine.
 
+Hitting a "hundo."
 
-Small “bleep” tune builds as you score higher.
+High Chance Up makes you more likely to get HP-ups, stat-changing items, and for Treasure Hoards to contain two items.
 
-
-High-velocity wall hits → satisfying rising-pitch crash.
-
-
-Normal hits → plink sounds.
-
-
-Screen shake on powerful shots.
-
-
-
-Controls
-Aiming: Move arrow side-to-side with mouse.
-
-
-Power:
-
-
-Option 1: Move mouse up/down.
-
-
-Option 2: Pull back/flick mechanic.
-
-
-Shooting: Press space (or mouse click).
-
-
-Additional Controls:
-
-
-1–4 keys adjust ball speed.
-
-
-1–2 activation item slots (3 with power-up).
-
-
-
-Core Gameplay
+Health, Currency, and Exploration
 Health
-Represented as cracks in the skee-ball machine’s top screen.
-
-
-When cracks reach the limit → death.
-
-
-Combat
-Damage = score earned per throw.
-
-
-Machine destruction adds attack points + overall score.
-
-
-Overkill damage → bonus tickets (currency).
-
+Health is visually represented by the cracks on the top screen of the virtual Skee-Ball machine. Taking damage cracks the screen; running out of cracks leaves you "one tap" until the glass breaks and you die. Tape is a one-use item to repair the screen (gain HP).
 
 Currency
-Tickets replace money.
+The in-game currency is Tickets. You earn them from enemy drops, breaking the machine, and scoring higher than the required enemy threshold.
 
+World Structure
+The map is linear, starting at the Shop.
 
-Earned when score > threshold.
+You can only move Left or Right.
 
+The path includes Normal Rooms (with enemies), Challenge Rooms (score-based rewards), Item Rooms, Shrine Rooms, and culminates in the Boss Room on each side.
 
-Scoring & Holes
-Score slots may:
+Secret Rooms (Treasure Hoards) are only revealed if you break the machine within an adjacent room.
 
+Theme and Narrative
+The game is set in various retro-themed environments like an Arcade, 90s Restaurant, Tiki Bar, and Medieval Banquet. The aesthetic is designed to feel arcadey, with pixel text, screen shake, and satisfying sound effects.
 
-Drop items.
-
-
-Be procedurally generated for roguelike variety.
-
-
-Combo system: hitting same slot repeatedly = multiplier.
-
-
-Machine destruction:
-
-
-Breaks into bits/chunks (worth small points).
-
-
-Falling pieces into holes = bonus points.
-
-
-
-Levels
-Themes:
-
-
-Normal arcade.
-
-
-Water level.
-
-
-Rainforest (like Rainforest Café).
-
-
-Tiki bars.
-
-
-Medieval banquets.
-
-
-90s restaurants.
-
-
-Lane Configurations:
-
-
-Different skee-ball ramps.
-
-
-Temporary booster pads.
-
-
-Challenge Rooms:
- Meet score threshold or hit targets → earn items/tickets.
-
-
-Secret Rooms:
- Hidden bonuses.
-
-
-
-Items & Upgrades
-Passive/Visual Modifiers
-Examples: slimy ball, mimic ball, glass cannon, pinball paddles, poison balls, etc.
-Activation Items
-Triggered with hotkeys, charge over time (Isaac-style).
- Examples: skee bomb, sniper, wrecking ball, claw machine, ball pit, party time, giant laser.
-Stat Adjustments
-Ball speed increases.
-
-
-% chances for random effects.
-
-
-Ticket multipliers.
-
-
-Synergies
-Skee Bomb + Bowling Ball = Bowling Bomb.
-
-
-
-Shops
-Shopkeeper: Shill (based on your drawing).
-
-
-Animated, expressive, meme-style faces.
-
-
-Elevator shop moves between floors.
-
-
-Buying 3 power-ups = unique bonus item.
-
-
-Items purchased appear in future runs.
-
-
-One-use items: tape (heal cracks), boosters, temporary multipliers.
-
-
-
-Enemies & Bosses
-Regular Enemies
-Shown on top screen, PVZ-style.
-
-
-Interfere with the skee-ball machine (blocking, slowing balls, throwing them back).
-
-
-Designed to have counter-strategies without requiring rare power-ups.
-
-
-“Punching bag” enemies included for fun builds.
-
-
-Bosses
-Each floor: random boss choice (like Isaac/Hades).
-
-
-Example: roll balls into giant eyes.
-
-
-Lore-driven with humor/mystery themes.
-
-
-
-Progression & Replayability
-Items from shops, bosses, and room clears.
-
-
-Fever Time: destroy skee-ball table → freeze enemies + build up mega attack.
-
-
-Unlockables:
-
-
-Custom ball skins (8-ball, apple, smiley, Earth, ice ball, etc.).
-
-
-Charms (like RE4/Hades).
-
-
-Achievements (100% completion, all charms, secret endings).
-
-
-30 runs → unlock final/secret ending content.
-
-
-
-Narrative & Secret Ending
-Second shopkeeper: hooded figure (Shill in disguise).
-
-
-Betrayal twist: Shill is lonely and traps players in endless loops.
-
-
-Final battle = all shop music remixed.
-
-
-Ending scene: Shill cries, begging you to stay.
-
-
-Credits play with title screen piano remix.
-
-
-
-Atmosphere & Player Experience
-Arcade + gambling vibes.
-
-
-Humor, mystery, and restaurant-inspired worlds.
-
-
-“Fast-paced but fair” → short runs with variety.
-
-
-
-Music & Sound
-Battle: Arcadey piano-rock (Paramore Riot! vibes).
-
-
-Low HP: Pokémon B/W low-health remix.
-
-
-Shop: Persona 5–style chill hip hop.
-
-
-Floors: Unique songs per level.
-
-
-1 HP: Triumphant gym-battle-like track.
-
-
-Final boss: Remix of all shop themes.
-
-
-
-Extra Systems
-Sacrifice System: Give up resources (health, tickets) for stronger items.
-
-
-Ball Charge Shot: Wristbands on character light up to show power.
-
-
-Anti-Spam Mechanic: Delay between throws + shielding enemies.
-
-
-Level Generation: Procedural, roguelike style.
-
-
-
-
+The plot involves the character being trapped in a looping cycle by the charming shopkeeper, Shill, who is secretly doing it out of loneliness. Progression through the loops reveals the narrative, ultimately leading to a final battle where the player chooses to stay or leave the shopkeeper.

@@ -1,6 +1,7 @@
 Progression & Customization
 The game is heavily built around character progression via items and the unique Charm system.
 
+
 Items and Stats
 Items come in three types:
 

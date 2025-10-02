@@ -23,6 +23,10 @@ Throw Speed: The speed at which you can launch the ball.
 
 Points: The base damage/score of your throw.
 
+
+
+
+
 Charms (The Big Deal)
 Charms are unique character-altering items, divided into two types:
 
@@ -37,6 +41,9 @@ Building Charms: Both big and small charms can be leveled up by completing in-ga
 Multipliers (Chance Up & Money Up)
 The game features a Chance Up (item/event probability) and Money Up (ticket gain) system that increases as your "chance percentage" is high.
 
+
+
+
 Chance Percentage is boosted by successful play actions:
 
 Not getting hit.
@@ -48,6 +55,7 @@ Breaking the machine.
 Hitting a "hundo."
 
 High Chance Up makes you more likely to get HP-ups, stat-changing items, and for Treasure Hoards to contain two items.
+
 
 
 
@@ -82,5 +90,6 @@ Secret Rooms (Treasure Hoards) are only revealed if you break the machine within
 
 Theme and Narrative
 The game is set in various retro-themed environments like an Arcade, 90s Restaurant, Tiki Bar, and Medieval Banquet. The aesthetic is designed to feel arcadey, with pixel text, screen shake, and satisfying sound effects.
+
 
 The plot involves the character being trapped in a looping cycle by the charming shopkeeper, Shill, who is secretly doing it out of loneliness. Progression through the loops reveals the narrative, ultimately leading to a final battle where the player chooses to stay or leave the shopkeeper.
